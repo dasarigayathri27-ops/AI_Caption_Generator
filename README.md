@@ -1,39 +1,76 @@
+# ContentForge AI – Generative AI Content Generator
 
-# AI Social Media Caption Generator
-
-## About
-This is a beginner-friendly Generative AI project
-that generates Instagram captions using Google Gemini API.
+## Project Overview
+ContentForge AI is a Python-based Generative AI application that uses Google's Gemini API to generate creative social media content.
 
 ## Features
-- Generates 3 captions
-- Supports funny, professional and casual tones
-- Accepts user topics
-- Handles API errors
-- Protects API keys using .env
+- Generate AI-powered social media captions.
+- Generate engaging tweets.
+- Create structured blog outlines.
+- Regenerate content with fresh prompts.
+- View previously generated content.
+- Save and load content history using JSON.
+- Supports different caption tones: Funny, Professional, and Casual.
 
-## Technologies
+## Technologies Used
 - Python
 - Google Gemini API
+- Generative AI
+- Prompt Engineering
+- JSON
 - python-dotenv
-- VS Code
 
-## Installation
+## Project Structure
+```text
+AI_Caption_Generator/
+│
+├── main.py
+├── prompts.py
+├── history_manager.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+└── .env
+```
 
-1. Clone or download this project.
-2. Install dependencies:
+## Installation and Setup
 
-   pip install -r requirements.txt
+### 1. Install dependencies
+```bash
+pip install -r requirements.txt
+```
 
-3. Create a .env file.
-4. Add your Gemini API key:
+### 2. Configure API Key
 
-   GEMINI_API_KEY=your_api_key
+Create a `.env` file in the project folder and add:
 
-5. Run the application:
+```text
+GEMINI_API_KEY=your_api_key_here
+```
 
-   python main.py
+Replace `your_api_key_here` with your actual Gemini API key.
 
-## Usage
-Enter any topic and select a tone.
-Type quit to exit.
+### 3. Run the project
+```bash
+python main.py
+```
+
+## Application Menu
+1. Generate Caption
+2. Generate Tweet
+3. Generate Blog Outline
+4. View History
+5. Regenerate Content
+6. Quit
+
+## Output
+The application generates captions, tweets, and blog outlines based on user-provided topics. Generated content can be viewed through the history feature.
+
+## Project Objective
+To understand Generative AI, prompt engineering, API integration, and Python-based content automation.
+
+## Author
+Engineering Student
+
+## Security
+API keys are stored in the `.env` file and excluded from GitHub using `.gitignore`.
