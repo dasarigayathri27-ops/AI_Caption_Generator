@@ -91,3 +91,38 @@ Title: [Blog title]
 
 Include 4 to 6 main section headings.
 """
+def calendar_prompt(topics, days):
+    return f"""
+{SYSTEM_PROMPT}
+
+Create a weekly social media content calendar.
+
+Topics: {topics}
+Days: {days}
+
+Respond with ONLY valid JSON matching this schema.
+Do not include markdown code fences or explanations.
+
+Return a JSON array with one object for each day.
+
+Each object must contain:
+- day: string
+- type: string
+- topic: string
+- text: string
+- hashtags: list of strings
+
+Example:
+[
+    {{
+        "day": "Monday",
+        "type": "caption",
+        "topic": "Artificial Intelligence",
+        "text": "AI is shaping the future!",
+        "hashtags": ["#AI", "#Technology"]
+    }}
+]
+
+Generate one item for each day provided.
+Make the content engaging and original.
+"""
